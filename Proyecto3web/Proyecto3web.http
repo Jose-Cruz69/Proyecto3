@@ -1,0 +1,6 @@
+@Proyecto3web_HostAddress = http://localhost:5275
+
+GET {{Proyecto3web_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
