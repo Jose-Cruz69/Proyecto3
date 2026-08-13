@@ -1,0 +1,22 @@
+﻿/Proyecto3web.sln
+
+# Archivos de build
+bin/
+obj/
+
+#rider
+.idea/
+
+# Las credenciales de Firebase nunca se deben de subir
+**/Config/firebase-credentials.json
+
+#archivos locales
+appsettings.Development.json
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+#archivos del usuario
+*.user
+*.suo

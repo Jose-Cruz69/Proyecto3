@@ -31,3 +31,5 @@ C:\Users\jdc98\RiderProjects\Proyecto3web\Proyecto3web\obj\Debug\net10.0\refint\
 C:\Users\jdc98\RiderProjects\Proyecto3web\Proyecto3web\obj\Debug\net10.0\Proyecto3web.pdb
 C:\Users\jdc98\RiderProjects\Proyecto3web\Proyecto3web\obj\Debug\net10.0\Proyecto3web.genruntimeconfig.cache
 C:\Users\jdc98\RiderProjects\Proyecto3web\Proyecto3web\obj\Debug\net10.0\ref\Proyecto3web.dll
+C:\Users\jdc98\RiderProjects\Proyecto3web\Proyecto3web\bin\Debug\net10.0\Controllers\firebase-credentials.json
+C:\Users\jdc98\RiderProjects\Proyecto3web\Proyecto3web\obj\Debug\net10.0\Proyecto3web.sourcelink.json
